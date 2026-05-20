@@ -1,0 +1,6 @@
+{
+  "name": "Student To-Do List & Dashboard",
+  "description": "A modern and interactive dashboard for students to manage tasks, schedule, and academic profile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
